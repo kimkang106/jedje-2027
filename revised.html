@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>직업계고 편제표 수정본</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
+<style>
+:root{--bg:#F6F8FB;--surface:#FFFFFF;--alt:#EEF2F7;--line:#D8E0EA;--ink:#18212C;--ink2:#4D5A69;--ink3:#7A8796;--accent:#00489A;--accent-ink:#FFFFFF;--soft:#E4EDF8;
+--no:#B42318;--nobg:#FCE9E7;--ck:#94570A;--ckbg:#FBF0DC;--ok:#1E7A3A;--okbg:#E4F3E8;--wt:#4D5A69;--wtbg:#EEF2F7;--kp:#2B5FA8;--kpbg:#E3ECF9;
+--sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;--r:12px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F141B;--surface:#161D27;--alt:#1C2531;--line:#2B3746;--ink:#E7EDF4;--ink2:#A9B5C3;--ink3:#7F8C9B;--accent:#7FB3F0;--accent-ink:#0F141B;--soft:#1A2C44;--no:#F49A90;--nobg:#3A1D1A;--ck:#F0C06A;--ckbg:#3A2C13;--ok:#7FD39B;--okbg:#16301F;--wt:#A9B5C3;--wtbg:#1C2531;--kp:#9DBDF2;--kpbg:#1A2C44;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F141B;--surface:#161D27;--alt:#1C2531;--line:#2B3746;--ink:#E7EDF4;--ink2:#A9B5C3;--ink3:#7F8C9B;--accent:#7FB3F0;--accent-ink:#0F141B;--soft:#1A2C44;--no:#F49A90;--nobg:#3A1D1A;--ck:#F0C06A;--ckbg:#3A2C13;--ok:#7FD39B;--okbg:#16301F;--wt:#A9B5C3;--wtbg:#1C2531;--kp:#9DBDF2;--kpbg:#1A2C44;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55;word-break:keep-all}
+button,input,select{font:inherit;color:inherit}
+a{color:var(--accent)}
+.wrap{max-width:1100px;margin:0 auto;padding:16px max(16px,env(safe-area-inset-left)) 64px max(16px,env(safe-area-inset-right))}
+.eyebrow{font-size:13px;color:var(--accent);font-weight:700}
+h1{font-size:clamp(22px,5vw,28px);margin:2px 0 4px;font-weight:800}
+h2{font-size:17px;margin:0}
+.muted{color:var(--ink2);font-size:13.5px}.tiny{color:var(--ink3);font-size:12.5px}
+.notice{padding:10px 12px;border-radius:10px;background:var(--soft);font-size:13.5px;margin:10px 0 14px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tools input,.tools select{min-height:38px;border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--surface)}
+.tools input{flex:1 1 200px;min-width:0}
+.list{display:flex;flex-direction:column;gap:10px}
+.sc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.head{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;white-space:nowrap}
+.p-no{background:var(--nobg);color:var(--no)}.p-ck{background:var(--ckbg);color:var(--ck)}.p-ok{background:var(--okbg);color:var(--ok)}.p-wt{background:var(--wtbg);color:var(--wt)}.p-kp{background:var(--kpbg);color:var(--kp)}
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px}
+.fbox{background:var(--alt);border-radius:9px;padding:8px 10px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.fbox h3{margin:0;font-size:12.5px;color:var(--ink2)}
+.fl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;min-width:0}
+.fl span{min-width:0;overflow-wrap:anywhere}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:7px;padding:3px 9px;cursor:pointer;font-size:12.5px;text-decoration:none;color:var(--ink);white-space:nowrap}
+.btn:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.txt{font-size:13.5px;white-space:pre-wrap}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:13.5px}
+dt{color:var(--ink3);white-space:nowrap}dd{margin:0;min-width:0}
+.viewer{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:16px;z-index:20}
+.viewer .pane{background:var(--surface);border-radius:12px;max-width:1200px;width:100%;max-height:90vh;display:flex;flex-direction:column;overflow:hidden}
+.viewer .bar{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:10px 12px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.viewer .body{overflow:auto;padding:8px}
+.viewer table{border-collapse:collapse;font-size:12px}
+.viewer td{border:1px solid var(--line);padding:2px 5px;white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">2027학년도 고등학교 신입생 교육과정 편제표 점검 · 직업계고</div>
+  <h1>직업계고 편제표 수정본</h1>
+  <p class="muted" id="asof"></p>
+  <div class="notice">학교마다 <b>10월 제출 원본</b>과 점검 결과 환류 뒤 학교가 보낸 <b>수정본</b>을 나란히 둡니다. 엑셀은 <b>보기</b>로 바로 열어 볼 수 있고, 한글(hwp·hwpx) 파일은 내려받아 여세요. '확인 결과'는 고교교육과정지원센터가 수정본을 대조한 메모입니다.</div>
+  <div class="tools">
+    <input type="search" id="q" placeholder="학교명 검색" aria-label="학교명 검색">
+    <select id="fk" aria-label="학교 유형"><option value="">유형 전체</option></select>
+    <select id="fs" aria-label="환류 상태"><option value="">상태 전체</option></select>
+    <select id="fr" aria-label="수정본 여부"><option value="">수정본 전체</option><option value="y">수정본 있음</option><option value="n">수정본 없음</option></select>
+  </div>
+  <div class="list" id="list"><p class="muted">불러오는 중…</p></div>
+</div>
+<script src="lib/xlsx.full.min.js"></script>
+<script>
+(async()=>{
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const D=await (await fetch('data/revised.json',{cache:'no-store'})).json();
+document.getElementById('asof').textContent=`${D.asof} 기준 · 직업계고·종합고 ${D.schools.length}교 · 수정본이 있는 학교 ${D.schools.filter(s=>s.rev.length).length}교`;
+const PC={'미회신':'p-no','확인 필요':'p-ck','해명·유지':'p-kp','추후 제출':'p-wt','정리됨':'p-ok','회신 대상 아님':'p-wt'};
+const uniq=a=>[...new Set(a)];
+uniq(D.schools.map(s=>s.kind)).forEach(k=>fk.insertAdjacentHTML('beforeend',`<option>${esc(k)}</option>`));
+['확인 필요','미회신','추후 제출','해명·유지','정리됨','회신 대상 아님'].forEach(k=>fs.insertAdjacentHTML('beforeend',`<option>${k}</option>`));
+const order={'확인 필요':0,'미회신':1,'추후 제출':2,'해명·유지':3,'정리됨':4,'회신 대상 아님':5};
+function fileRow(f,label){const x=/\.xlsx$/i.test(f.f);return `<div class="fl"><span>${esc(f.name)}${label?` <span class="tiny">${esc(label)}</span>`:''}</span>${x?`<button class="btn" data-view="${esc(f.f)}" data-name="${esc(f.name)}">보기</button>`:''}<a class="btn" href="${esc(f.f)}" download="${esc(f.name)}">내려받기</a>${f.pdf?`<a class="btn" href="${esc(f.pdf)}" target="_blank" rel="noopener">PDF</a>`:''}</div>`}
+function render(){
+  const q=document.getElementById('q').value.trim(),k=fk.value,st=fs.value,r=fr.value;
+  const a=D.schools.filter(s=>(!q||s.name.includes(q))&&(!k||s.kind===k)&&(!st||s.cls===st)&&(!r||(r==='y')===(s.rev.length>0)))
+    .sort((x,y)=>(order[x.cls]-order[y.cls])||x.name.localeCompare(y.name,'ko'));
+  document.getElementById('list').innerHTML=a.length?a.map(s=>`<article class="sc">
+    <div class="head"><h2>${esc(s.name)}</h2><span class="pill ${PC[s.cls]||'p-wt'}">${esc(s.cls)}</span><span class="tiny">${esc(s.sg)} · ${esc(s.kind)}${s.at?` · 최근 회신 ${esc(s.at)}`:''}</span></div>
+    <div class="files">
+      <div class="fbox"><h3>10월 제출 원본</h3>${s.orig.length?s.orig.map(f=>fileRow(f)).join(''):'<span class="tiny">입력 시스템 제출(엑셀 원본 없음)</span>'}</div>
+      <div class="fbox"><h3>수정본${s.rev.length?` ${s.rev.length}개`:''}</h3>${s.rev.length?s.rev.map(f=>fileRow(f,f.date+' 회신')).join(''):'<span class="tiny">아직 받은 수정본 없음</span>'}</div>
+    </div>
+    ${s.sum||s.verify||s.next?`<dl>${s.sum?`<dt>학교 회신</dt><dd class="txt">${esc(s.sum)}</dd>`:''}${s.verify?`<dt>확인 결과</dt><dd class="txt">${esc(s.verify)}</dd>`:''}${s.next&&s.cls!=='회신 대상 아님'?`<dt>남은 일</dt><dd class="txt">${esc(s.next)}</dd>`:''}</dl>`:''}
+  </article>`).join(''):'<p class="muted">조건에 맞는 학교가 없습니다.</p>';
+}
+['q','fk','fs','fr'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('[data-view]'); if(!b)return;
+  const ov=document.createElement('div'); ov.className='viewer'; ov.innerHTML=`<div class="pane" role="dialog" aria-label="${esc(b.dataset.name)}"><div class="bar"><b>${esc(b.dataset.name)}</b><span class="tiny" id="vs"></span><button class="btn" id="vx">닫기</button></div><div class="body" id="vb">여는 중…</div></div>`;
+  document.body.append(ov); ov.addEventListener('click',ev=>{if(ev.target===ov||ev.target.id==='vx')ov.remove()});
+  try{const wb=XLSX.read(await (await fetch(b.dataset.view)).arrayBuffer(),{type:'array'});
+    const names=wb.SheetNames.filter(n=>!/삭제금지|참고/.test(n));
+    const vs=ov.querySelector('#vs'); vs.innerHTML=names.map((n,i)=>`<button class="btn" data-sh="${i}">${esc(n)}</button>`).join(' ');
+    const show=i=>{ov.querySelector('#vb').innerHTML=XLSX.utils.sheet_to_html(wb.Sheets[names[i]],{editable:false})};
+    vs.querySelectorAll('[data-sh]').forEach(x=>x.onclick=()=>show(+x.dataset.sh)); show(0);
+  }catch(err){ov.querySelector('#vb').textContent='파일을 열지 못했습니다. 내려받아 여세요.'}
+});
+render();
+})();
+</script>
+</body>
+</html>
